@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="id" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Presentasi laporan Praktik Kerja Lapangan Matilda Kenisha Iskandar di Koding Akademi by MediaTech.">
+  <meta name="theme-color" content="#15181b">
+  <title>Presentasi Laporan PKL · Matilda Kenisha Iskandar</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" data-action="home">
+      <span class="brand-mark">MK</span>
+      <span><b>Matilda Kenisha</b><small>Presentasi PKL · 2026</small></span>
+    </a>
+    <nav id="chapters" aria-label="Navigasi bab"></nav>
+    <div class="tools">
+      <button class="icon-button" data-action="help" aria-label="Pintasan keyboard">?</button>
+      <button class="icon-button" data-action="theme" aria-label="Ganti tema">◐</button>
+    </div>
+    <div class="progress"><span id="progress"></span></div>
+  </header>
+
+  <main>
+    <div class="status">
+      <div><span id="chapter-label"></span><b id="chapter-title"></b><span id="section-title"></span></div>
+      <span id="section-count"></span>
+      <nav id="sections" aria-label="Navigasi bagian"></nav>
+    </div>
+    <section id="slide" aria-live="polite"></section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="buttons">
+        <button class="button" data-action="previous">← Sebelumnya</button>
+        <button class="button" data-action="next">Selanjutnya →</button>
+      </div>
+      <nav id="chapter-dots" aria-label="Pilih bab"></nav>
+      <button class="button primary" data-action="next-chapter">Bab Berikutnya →</button>
+    </div>
+  </footer>
+
+  <dialog id="help">
+    <button class="close" data-action="close-help" aria-label="Tutup">×</button>
+    <h2>Pintasan Keyboard</h2>
+    <p>Bagian berikutnya: <kbd>→</kbd> atau <kbd>Space</kbd></p>
+    <p>Bagian sebelumnya: <kbd>←</kbd></p>
+    <p>Tampilkan pintasan: <kbd>?</kbd> · Tutup: <kbd>Esc</kbd></p>
+  </dialog>
+
+  <template data-chapter="Sampul" data-section="Cover">
+    <div class="center">
+      <small class="eyebrow">Presentasi Ujian · 2026</small>
+      <h1>Laporan Praktik<br><span class="accent">Kerja Lapangan</span></h1>
+      <p class="lead">Koding Akademi by MediaTech</p>
+      <article class="card cover">
+        <header><b>Identitas Peserta</b><span class="tag">PKL 2026</span></header>
+        <dl>
+          <div><dt>Nama</dt><dd>Matilda Kenisha Iskandar</dd></div>
+          <div><dt>NIS</dt><dd>7438</dd></div>
+          <div><dt>Kelas</dt><dd>XI RPL 1</dd></div>
+          <div><dt>Kompetensi</dt><dd>Rekayasa Perangkat Lunak</dd></div>
+          <div><dt>Sekolah</dt><dd>SMK TI Bali Global Denpasar</dd></div>
+          <div><dt>Tahun</dt><dd>2026</dd></div>
+        </dl>
+        <button class="button primary full" data-action="start">Mulai Presentasi →</button>
+      </article>
+    </div>
+  </template>
+
+  <template data-chapter="Pendahuluan" data-section="Latar Belakang">
+    <small class="eyebrow">02 · Pendahuluan</small>
+    <h2>Latar belakang PKL.</h2>
+    <article class="card">
+      <h3>Alasan pelaksanaan Praktik Kerja Lapangan</h3>
+      <ul>
+        <li>Perkembangan teknologi informasi semakin pesat dan memengaruhi berbagai bidang kehidupan.</li>
+        <li>Dunia industri membutuhkan tenaga kerja yang memiliki keterampilan dan pengalaman praktis.</li>
+        <li>PKL menjadi bentuk penerapan ilmu yang telah dipelajari di sekolah.</li>
+        <li>Melalui PKL, siswa memperoleh pengalaman kerja langsung dan belajar beradaptasi dengan lingkungan profesional.</li>
+      </ul>
+      <aside><b>Tempat Pelaksanaan</b><p>Koding Akademi by MediaTech.</p></aside>
+    </article>
+  </template>
+
+  <template data-chapter="Pendahuluan" data-section="Tujuan PKL">
+    <small class="eyebrow">03 · Tujuan PKL</small>
+    <h2>Tujuan umum dan khusus.</h2>
+    <div class="grid two">
+      <article class="card">
+        <h3>Tujuan Umum</h3>
+        <ul>
+          <li>Memperoleh pengalaman kerja secara langsung.</li>
+          <li>Menerapkan ilmu dan keterampilan dari sekolah.</li>
+          <li>Meningkatkan kedisiplinan, tanggung jawab, dan komunikasi.</li>
+          <li>Mempersiapkan diri menghadapi dunia kerja.</li>
+        </ul>
+      </article>
+      <article class="card">
+        <h3>Tujuan Khusus</h3>
+        <ul>
+          <li>Memahami proses pembelajaran coding dan teknologi pendidikan.</li>
+          <li>Mendapatkan pengalaman membantu pengajaran coding untuk anak-anak.</li>
+          <li>Mengembangkan kemampuan mempersiapkan materi pembelajaran.</li>
+          <li>Meningkatkan kreativitas, kerja sama, dan tanggung jawab.</li>
+        </ul>
+      </article>
+    </div>
+  </template>
+
+  <template data-chapter="Profil Perusahaan" data-section="Profil Perusahaan">
+    <small class="eyebrow">04 · Profil Perusahaan</small>
+    <h2>Koding Akademi by MediaTech</h2>
+    <div class="grid two">
+      <article class="card">
+        <h3>Profil Singkat</h3>
+        <ul class="company-facts">
+          <li><b>Berdiri</b><span>Sejak 2009</span></li>
+          <li><b>Lokasi</b><span>Denpasar, Bali</span></li>
+          <li><b>Murid aktif</b><span>Lebih dari 300</span></li>
+          <li><b>Pembelajaran</b><span>Offline dan online</span></li>
+        </ul>
+      </article>
+      <article class="card">
+        <h3>Lembaga Pendidikan Teknologi</h3>
+        <p>Berfokus pada Coding, Artificial Intelligence, dan Robotics untuk anak-anak sejak usia dini.</p>
+        <p>Bekerja sama dengan berbagai sekolah nasional dan internasional di Bali.</p>
+        <span class="tag">Coding · AI · Robotics</span>
+      </article>
+    </div>
+  </template>
+
+  <template data-chapter="Profil Perusahaan" data-section="Visi dan Misi">
+    <small class="eyebrow">05 · Visi dan Misi</small>
+    <h2>Arah pendidikan Koding Akademi.</h2>
+    <div class="grid two">
+      <article class="card">
+        <h3>Visi</h3>
+        <p>Menjadi pionir institusi pendidikan teknologi Indonesia yang mencetak generasi inovator, memiliki literasi digital tinggi, dan berdaya saing global.</p>
+      </article>
+      <article class="card">
+        <h3>Misi</h3>
+        <ul>
+          <li>Menediakan kurikulum teknologi terkini dan relevan.</li>
+          <li>Membangun lingkungan belajar yang menyenangkan, interaktif, dan kreatif.</li>
+          <li>Memberdayakan pengajar melalui metode coding dan robotika terstruktur.</li>
+        </ul>
+      </article>
+    </div>
+  </template>
+
+  <template data-chapter="Profil Perusahaan" data-section="Bidang Usaha dan Layanan">
+    <small class="eyebrow">06 · Bidang Usaha</small>
+    <h2>Tiga layanan utama.</h2>
+    <div class="grid three">
+      <article class="card"><h3>1. Basic Coding</h3><p>Pemrograman dasar menggunakan Scratch, PictoBlox, dan Roblox Studio.</p></article>
+      <article class="card"><h3>2. Programming</h3><p>Pembelajaran HTML, CSS, Python, Java, dan C++ untuk melatih logika pemrograman.</p></article>
+      <article class="card"><h3>3. Robotics</h3><p>Perakitan dan pemrograman robot menggunakan LEGO WeDo dan LEGO Mechanic.</p></article>
+    </div>
+  </template>
+
+  <template data-chapter="Pelaksanaan PKL" data-section="Pelaksanaan dan Posisi">
+    <small class="eyebrow">07 · Pelaksanaan PKL</small>
+    <h2>Tempat, periode, dan posisi.</h2>
+    <div class="grid two">
+      <article class="card">
+        <h3>Informasi Pelaksanaan</h3>
+        <ul class="company-facts">
+          <li><b>Tempat</b><span>Koding Akademi by MediaTech</span></li>
+          <li><b>Periode</b><span>Juli – Desember 2026</span></li>
+          <li><b>Posisi</b><span>Assistant Teacher / Asisten Pengajar</span></li>
+        </ul>
+      </article>
+      <article class="card">
+        <h3>Kegiatan Utama</h3>
+        <ul>
+          <li>Membantu guru dalam pembelajaran coding.</li>
+          <li>Mendampingi siswa mengerjakan proyek.</li>
+          <li>Mempersiapkan dan mempelajari materi.</li>
+          <li>Mendokumentasikan dan menyiapkan perangkat LEGO.</li>
+        </ul>
+      </article>
+    </div>
+  </template>
+
+  <template data-chapter="Kegiatan PKL" data-section="Rangkuman Bulanan">
+    <small class="eyebrow">08 · Rangkuman Kegiatan</small>
+    <h2>Kegiatan dari Juli hingga Desember 2026.</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Bulan</th><th>Kegiatan</th></tr></thead>
+        <tbody>
+          <tr><th>Juli</th><td>Pengenalan perusahaan, belajar Scratch, LEGO WeDo, dan mulai mengajar.</td></tr>
+          <tr><th>Agustus</th><td>Mengajar, mempelajari Scratch, PictoBlox, LEGO WeDo, dan FWM.</td></tr>
+          <tr><th>September</th><td>Mengajar, Minecraft Education, dan persiapan STEM Balloon Car.</td></tr>
+          <tr><th>Oktober</th><td>Mengajar dan mempelajari LEGO Mechanic.</td></tr>
+          <tr><th>November</th><td>Mengajar dan merapikan perangkat LEGO.</td></tr>
+          <tr><th>Desember</th><td>Persiapan pelepasan dan ujian PKL.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </template>
+
+  <template data-chapter="Tugas & Tanggung Jawab" data-section="Peran Assistant Teacher">
+    <small class="eyebrow">09 · Tugas dan Tanggung Jawab</small>
+    <h2>Peran utama sebagai Assistant Teacher.</h2>
+    <div class="grid two">
+      <article class="card">
+        <h3>Assistant Teacher</h3>
+        <ul>
+          <li>Membantu guru dalam kegiatan pembelajaran.</li>
+          <li>Mendampingi siswa selama proses belajar.</li>
+          <li>Membantu menjelaskan materi.</li>
+          <li>Mendokumentasikan kegiatan pembelajaran.</li>
+        </ul>
+      </article>
+      <article class="card">
+        <h3>Assistant Teacher – Materi Coding</h3>
+        <ul>
+          <li>Membantu mengajarkan Scratch.</li>
+          <li>Membantu mengajarkan PictoBlox AI.</li>
+          <li>Membimbing siswa memahami blok pemrograman.</li>
+          <li>Membantu menyelesaikan proyek coding.</li>
+        </ul>
+      </article>
+    </div>
+  </template>
+
+  <template data-chapter="Materi & Teknologi" data-section="Software dan Robotika">
+    <small class="eyebrow">10 · Software dan Teknologi</small>
+    <h2>Platform yang dipelajari selama PKL.</h2>
+    <div class="grid platform-grid">
+      <article class="card platform-card">
+        <img src="assets/img3.png" alt="Tampilan Scratch yang digunakan selama PKL">
+        <div><h3>Scratch</h3><p>Pemrograman visual berbasis block coding untuk membuat animasi, permainan, dan cerita interaktif.</p></div>
+      </article>
+      <article class="card platform-card">
+        <img src="assets/img2.png" alt="Tampilan PictoBlox AI yang digunakan selama PKL">
+        <div><h3>PictoBlox AI</h3><p>Block coding yang mengintegrasikan AI, seperti face detection, object detection, dan speech recognition.</p></div>
+      </article>
+      <article class="card platform-card">
+        <img src="assets/img1.png" alt="Tampilan Minecraft Education yang digunakan selama PKL">
+        <div><h3>Minecraft Education</h3><p>Pembelajaran coding melalui lingkungan Minecraft dengan misi dan tantangan interaktif.</p></div>
+      </article>
+      <article class="card platform-card">
+        <img src="assets/image.png" alt="Tampilan LEGO Education yang digunakan selama PKL">
+        <div><h3>LEGO Education</h3><p>Media pembelajaran robotika melalui perakitan komponen dan logika pemrograman.</p></div>
+      </article>
+    </div>
+  </template>
+
+  <template data-chapter="Hasil & Pengalaman" data-section="Before and After PKL">
+    <small class="eyebrow">11 · Hasil dan Pengalaman</small>
+    <h2>Perubahan kemampuan setelah PKL.</h2>
+    <div class="grid two">
+      <article class="card">
+        <h3>Sebelum PKL</h3>
+        <ul>
+          <li>Pengetahuan aplikasi coding masih terbatas.</li>
+          <li>Belum memahami pembelajaran robotika secara langsung.</li>
+          <li>Kurang percaya diri berhadapan dengan orang baru.</li>
+          <li>Belum memiliki banyak pengalaman mengajar.</li>
+        </ul>
+      </article>
+      <article class="card">
+        <h3>Setelah PKL</h3>
+        <ul>
+          <li>Mengenal berbagai platform coding.</li>
+          <li>Memahami penerapan coding dan teknologi dalam pembelajaran.</li>
+          <li>Mendapatkan pengalaman sebagai Assistant Teacher.</li>
+          <li>Lebih percaya diri, mandiri, komunikatif, dan bertanggung jawab.</li>
+        </ul>
+      </article>
+    </div>
+  </template>
+
+  <template data-chapter="Penutup" data-section="Kesimpulan dan Q&A">
+    <div class="center">
+      <small class="eyebrow">12 · Kesimpulan dan Penutup</small>
+      <h2>Kesimpulan dan saran.</h2>
+      <div class="grid two advice">
+        <article class="card">
+          <h3>Kesimpulan</h3>
+          <p>PKL di Koding Akademi memberikan pengalaman dan pengetahuan baru dalam pendidikan teknologi, coding, dan robotika. Sebagai Assistant Teacher, saya menerapkan ilmu sekolah sekaligus mengembangkan komunikasi, kesabaran, kemandirian, dan tanggung jawab.</p>
+        </article>
+        <article class="card">
+          <h3>Saran</h3>
+          <p><b>Perusahaan:</b> terus memberikan arahan, bimbingan, dan evaluasi berkala.</p>
+          <p><b>Sekolah:</b> tingkatkan pembekalan materi dan keterampilan praktis sebelum PKL.</p>
+        </article>
+      </div>
+      <p class="thank-you">THANK YOU</p>
+      <p class="lead">Questions &amp; Answers</p>
+      <p>Terima kasih atas perhatian Bapak/Ibu penguji.</p>
+    </div>
+  </template>
+</body>
+</html>
